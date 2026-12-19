@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YT CUTTER — Algorithm Pulse</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header><div class="brand"><span class="mark">YT</span><span> CUTTER</span></div><div class="by">POWERED BY <b>ALGORITHM PULSE</b></div></header>
+<main>
+<section class="hero"><div class="eyebrow">VIDEO WORKSPACE</div><h1>Cut. Enhance. <em>Export.</em></h1><p>Make clean clips from your own video files in a few simple steps.</p></section>
+<section class="panel">
+<div class="tabs"><button class="tab active" data-tab="url">YouTube preview</button><button class="tab" data-tab="upload">Upload video</button></div>
+<div id="urlPane" class="pane">
+<label for="ytUrl">YouTube video link</label>
+<div class="urlrow"><input id="ytUrl" type="url" placeholder="https://www.youtube.com/watch?v=..."><button id="previewBtn" class="secondary">Preview</button></div>
+<div class="hint">The link opens an embedded YouTube preview. To export a clip, upload a video file you own or have permission to edit.</div>
+<div id="preview" class="preview empty">Your YouTube preview will appear here.</div>
+</div>
+<div id="uploadPane" class="pane hidden">
+<label for="videoFile">Choose video file</label>
+<div class="drop" id="drop"><input id="videoFile" type="file" accept="video/*"><div class="dropicon">＋</div><b>Choose a video</b><span>MP4, MOV, MKV, WebM and more</span></div>
+<div id="fileName" class="hint">No file selected yet.</div>
+</div>
+<div class="divider"></div>
+<h2>Clip settings</h2>
+<div class="fields">
+<div><label for="start">Start time</label><input id="start" value="00:00:00" placeholder="HH:MM:SS"></div>
+<div><label for="end">End time</label><input id="end" value="00:00:30" placeholder="HH:MM:SS"></div>
+</div>
+<label for="resolution">Export resolution</label>
+<select id="resolution"><option value="source">Keep source resolution (recommended)</option><option value="1080p">1080p Full HD</option><option value="4k">4K UHD (upscale)</option></select>
+<div class="note"><b>About 4K:</b> This enlarges the video to 3840×2160 using high-quality scaling. It cannot recreate details that were not in the original video.</div>
+<button id="exportBtn" class="primary">Export clip <span>↗</span></button>
+<div id="status" class="status" role="status"></div>
+</section>
+<footer>YT CUTTER <span>•</span> Powered by Algorithm Pulse<br><small>Use only videos you own or have permission to edit.</small></footer>
+</main>
+<script src="/static/app.js"></script>
+</body></html>

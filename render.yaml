@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: yt-cutter
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
